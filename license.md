@@ -161,7 +161,7 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Among Us · Actualizado 2026-12-08 · Compartido bajo licencia MIT*
+*Among Us · Actualizado 2026-12-09 · Compartido bajo licencia MIT*
 
 
-*Last updated: 2026-12-08*
+*Last updated: 2026-12-09*
