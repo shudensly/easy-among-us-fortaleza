@@ -161,4 +161,4 @@ Usa el botón de la sección de inicio rápido.
 
 ---
 
-*Among Us · Actualizado 2026-12-23 · Compartido bajo licencia MIT*
+*Among Us · Actualizado 2026-12-24 · Compartido bajo licencia MIT*
